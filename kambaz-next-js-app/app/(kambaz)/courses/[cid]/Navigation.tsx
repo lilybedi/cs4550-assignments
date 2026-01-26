@@ -13,5 +13,7 @@ export default function CourseNavigation() {
         </Link><br/>
       <Link href="/courses/1234/grades" id="wd-course-grades-link">Grades</Link><br/>
       <Link href="/courses/1234/people/table" id="wd-course-people-link">People</Link><br/>
+      <Link href="/courses/1234/people/table" id="wd-course-people-link">People</Link><br/>
+
     </div>
   );}

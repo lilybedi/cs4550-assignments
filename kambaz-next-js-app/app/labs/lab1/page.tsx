@@ -177,7 +177,7 @@ export default function Lab1() {
           <select multiple id="wd-select-many-genre">
             <option value="COMEDY"> Comedy          </option>
             <option value="DRAMA">           Drama           </option>
-            <option value="SCIFI"> Science Fiction </option>
+            <option value="SCIFI" selected> Science Fiction </option>
             <option value="FANTASY">         Fantasy         </option>
           </select>
           <h4>Other HTML field types</h4>
