@@ -1,19 +1,32 @@
 import Link from "next/link";
+import { FormControl } from "react-bootstrap";
 export default function Profile() {
   return (
-    <div id="wd-profile-screen">
-      <h3>Profile</h3>
-      <input defaultValue="alice" placeholder="username" className="wd-username"/><br/>
-      <input defaultValue="123"   placeholder="password" type="password"
-             className="wd-password" /><br/>
-      <input defaultValue="Alice" placeholder="First Name" id="wd-firstname" /><br/>
-      <input defaultValue="Wonderland" placeholder="Last Name" id="wd-lastname" /><br/>
-      <input defaultValue="2000-01-01" type="date" id="wd-dob" /><br/>
-      <input defaultValue="alice@wonderland" type="email" id="wd-email" /><br/>
-      <select defaultValue="FACULTY" id="wd-role">
-        <option value="USER">User</option>       <option value="ADMIN">Admin</option>
-        <option value="FACULTY">Faculty</option> <option value="STUDENT">Student</option>
-      </select><br/>
-      <Link href="signin" > Sign out </Link>
+    <div className="wd-main-content-offset" id="wd-profile-screen">
+
+      <FormControl id="wd-username"
+             placeholder="username"
+             className="mb-2"/><br />
+      <FormControl id="wd-password"
+             placeholder="password" type="password"
+             className="mb-2"/><br />
+      <FormControl id="wd-firstname"
+             placeholder="alice"
+             className="mb-2"/><br />
+      <FormControl id="wd-lastname"
+             placeholder="wonderland"
+             className="mb-2"/><br />
+      <FormControl id="wd-dob"
+             placeholder="mm/dd/yyyy" type="date"
+             className="mb-2"/><br />
+      <FormControl id="wd-dob"
+             placeholder="alice@wonderland.com"
+             className="mb-2"/><br />
+
+
+      <Link id="wd-signin-btn"
+            href="/account/profile"
+            className="btn btn-primary w-100 mb-2">
+            Sign Out </Link><br />
     </div>
 );}
